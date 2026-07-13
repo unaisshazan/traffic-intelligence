@@ -365,6 +365,7 @@ export default function CarCounter() {
         <div className="car-stat-card">
           <span className="car-stat-label">Total vehicles</span>
           <span className="car-stat-value">{stats.total}</span>
+          <span className="car-stat-sub">Unique intersection entries</span>
         </div>
         <div className="car-stat-card">
           <span className="car-stat-label">Congestion score</span>
